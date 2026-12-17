@@ -1,0 +1,21 @@
+{
+  "seen_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "workloads": [
+    {
+      "namespace": "demo",
+      "name": "api",
+      "fingerprint": "sha256:c76631708bbf3a452758e47d12b353a36ed04653bc21f84e30f458c92b378c4f",
+      "generation": 3,
+      "observed_generation": 3,
+      "ready_replicas": 2
+    },
+    {
+      "namespace": "demo",
+      "name": "worker",
+      "fingerprint": "sha256:c345f57cb217475dbd785e783831cfca0ec4d21ef1c76ebf4ceadaaaec0204b9",
+      "generation": 3,
+      "observed_generation": 3,
+      "ready_replicas": 1
+    }
+  ]
+}

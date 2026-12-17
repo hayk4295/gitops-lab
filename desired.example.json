@@ -1,0 +1,7 @@
+{
+  "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "workloads": [
+    {"namespace":"demo","name":"api","image_digest":"sha256:1111111111111111111111111111111111111111111111111111111111111111","replicas":2},
+    {"namespace":"demo","name":"worker","image_digest":"sha256:2222222222222222222222222222222222222222222222222222222222222222","replicas":1}
+  ]
+}
